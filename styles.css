@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'KZCorinthia';
+  src: url('https://cdn.jsdelivr.net/gh/Sadykovadinara2-code/fonts/KZCorinthia-_2_.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body,
+.t-title,
+.t-descr,
+h1, h2, h3, h4, h5, h6,
+p, span, a, div {
+  font-family: 'KZCorinthia', sans-serif !important;
+}
